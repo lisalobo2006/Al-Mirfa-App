@@ -1,0 +1,194 @@
+{
+  "trails": [
+    {
+      "name": "Port-to-Plate",
+      "ids": [
+        "port",
+        "fish",
+        "market",
+        "restaurant"
+      ],
+      "reward": "Free fish meal"
+    },
+    {
+      "name": "Al Mugheirah Bay Adventure",
+      "ids": [
+        "mangroves",
+        "water",
+        "adventure"
+      ],
+      "reward": "Adventure discount"
+    },
+    {
+      "name": "Coastal Relaxation",
+      "ids": [
+        "beach",
+        "cafe",
+        "camp"
+      ],
+      "reward": "Free coffee"
+    },
+    {
+      "name": "Marine & Pearl Heritage",
+      "ids": [
+        "reef",
+        "harvest",
+        "pearls"
+      ],
+      "reward": "Pearl purchase discount"
+    },
+    {
+      "name": "Desert & Camel Adventure",
+      "ids": [
+        "camel",
+        "desertcamp"
+      ],
+      "reward": "20% off a desert adventure package"
+    }
+  ],
+  "places": {
+    "port": [
+      "Al Mirfa Port",
+      "Explore the fishing port",
+      "⚓"
+    ],
+    "fish": [
+      "Fishing & Crabbing",
+      "Catch your own fish",
+      "🐟"
+    ],
+    "market": [
+      "Modern Fish Market",
+      "See how your fish is cleaned",
+      "▤"
+    ],
+    "restaurant": [
+      "Restaurant",
+      "Enjoy fresh local fish",
+      "♨"
+    ],
+    "mangroves": [
+      "Al Mugheirah Bay",
+      "Explore the mangroves",
+      "♧"
+    ],
+    "water": [
+      "Water Sports",
+      "Kayaking or paddleboarding",
+      "≈"
+    ],
+    "adventure": [
+      "Adventure Activities",
+      "Choose paintball, laser tag, target shooting or skate park",
+      "★"
+    ],
+    "beach": [
+      "Beach",
+      "Enjoy the coast",
+      "☀"
+    ],
+    "cafe": [
+      "Cafe",
+      "Stop for snacks and coffee",
+      "☕"
+    ],
+    "camp": [
+      "Camping & Stargazing",
+      "Camp near the beach",
+      "☾"
+    ],
+    "reef": [
+      "Coral Reefs",
+      "Scuba diving experience",
+      "≈"
+    ],
+    "harvest": [
+      "Pearl Harvesting",
+      "Discover traditional pearl harvesting",
+      "◇"
+    ],
+    "pearls": [
+      "Pearl Sellers",
+      "Explore local pearl sellers",
+      "◉"
+    ],
+    "glamp": [
+      "Bab Al Nojoum",
+      "Eco-glamping and wildlife",
+      "△"
+    ],
+    "camel": [
+      "Camel Riding",
+      "Experience traditional camel riding across the desert",
+      "🐪"
+    ],
+    "desertcamp": [
+      "Desert Camping",
+      "Enjoy a desert camp, sunset and stargazing",
+      "⛺"
+    ]
+  },
+  "benefits": {
+    "port": "10% off a fishing experience",
+    "fish": "10% off fishing equipment rental",
+    "market": "5% off fresh fish purchases",
+    "restaurant": "Free welcome drink",
+    "mangroves": "10% off a nature experience",
+    "water": "10% off kayaking or paddleboarding",
+    "adventure": "10% off an adventure activity",
+    "beach": "10% off at a partner cafe",
+    "cafe": "10% off coffee and snacks",
+    "camp": "10% off camping equipment rental",
+    "reef": "10% off scuba diving",
+    "harvest": "10% off a heritage experience",
+    "pearls": "5% off pearl purchases",
+    "glamp": "10% off eco-glamping",
+    "camel": "10% off camel riding",
+    "desertcamp": "10% off desert camping"
+  },
+  "milestones": [
+    [
+      1,
+      "First Explorer",
+      "Individual checkpoint reward"
+    ],
+    [
+      3,
+      "Bronze Explorer",
+      "Free coffee voucher"
+    ],
+    [
+      5,
+      "Silver Explorer",
+      "15% off a selected partner activity"
+    ],
+    [
+      10,
+      "Gold Explorer",
+      "20% off a selected partner experience"
+    ],
+    [
+      16,
+      "Al Mirfa Ambassador",
+      "Digital completion certificate + 25% partner discount"
+    ]
+  ],
+  "tokens": {
+    "port": "FxfVZEukWXYKlhgKFDPcGhRpgWQi4Fp_",
+    "fish": "GABFehp1ADCYFsB6QeKLwBaXfn7Bm7j0",
+    "market": "vXqJXd_zizHNK-nZm0NJe3nRBXWAH5DD",
+    "restaurant": "CC5tXjPmhr4oS5LPgKOD1zX0UqSv6GC-",
+    "mangroves": "k36Bo5tm5j-Rmop4mwF6l7ELaiywiGCs",
+    "water": "W2aXIASP1vN9otaDsZeY9zFn_CTlhlKo",
+    "adventure": "9He58pT6qofLOoPY0AjKE9lwb62oQ7Fl",
+    "beach": "N4qLsaFOUL5by2jbF0OgannLYV-YI1nT",
+    "cafe": "ckZMGxLAGlDHOmOga6e7WeZOPs-MVnvt",
+    "camp": "jRYziTeihDiD-i0BXe7uUr5kycU918HU",
+    "reef": "MK2nfF7MZ-FEQqmk5T5yNWEgHgzqgJ3a",
+    "harvest": "GkBmap4uIarTOaEGuM0Xgx9UqWD9iezW",
+    "pearls": "ikyWtHYCgCXvMjqA_g7TGJOjOvgwaWY3",
+    "glamp": "SVtK67TXDg06C_9bF2d3vNifhN2TlcJa",
+    "camel": "lgfY4jBjTH5XgofJb6R4G-jQz0YEdG8u",
+    "desertcamp": "YkknZ8Hs9GCxEw5tckKchu6Fqpvwn__v"
+  }
+}
